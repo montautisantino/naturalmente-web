@@ -111,7 +111,7 @@ var st=d.createElement('style');st.id='dn-pk-css';st.textContent=
 '.pk-lb button{position:absolute;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#10281a;font:900 20px/44px Arial,sans-serif;text-align:center;cursor:pointer;padding:0}.pk-lb .x{right:14px;top:10px;background:#fff}.pk-lb .pv{left:50%;bottom:18px;margin-left:-62px}.pk-lb .nx{left:50%;bottom:18px;margin-left:18px}'+
 '.pk-lb .ct{position:absolute;left:60px;right:60px;top:22px;color:#fff;font:700 13.5px/1.3 Figtree,Arial,sans-serif;text-align:center}'+
 '@media(min-width:768px){.dn-pk .sec{padding:28px 30px}.dn-pk .hero,.dn-pk .fin{padding:32px 30px}.dn-pk .hero .gr{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:24px;align-items:center}.dn-pk .fan{margin:0;height:236px}.dn-pk .fan img{width:108px;height:162px;margin-left:-54px}.dn-pk .hero h2{font-size:36px!important}'+
-'.dn-pk .tk .gr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0 28px;align-items:start}.dn-pk .tk .tic{margin-top:0}'+
+'.dn-pk .tk .gr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:auto auto 1fr;grid-template-areas:"h t" "s t" "g t";gap:0 28px;align-items:start}.dn-pk .tk .hd{grid-area:h}.dn-pk .tk .tic{grid-area:t;margin-top:0}.dn-pk .tk .sv{grid-area:s;margin-top:4px}.dn-pk .tk .gf{grid-area:g}'+
 '.dn-pk .bks{grid-template-columns:1fr 1fr}.dn-pk .bk:first-child{grid-column:1/-1;grid-template-columns:110px minmax(0,1fr)}.dn-pk .bk:first-child .cv{width:110px;height:165px}'+
 '.dn-pk .two{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.dn-pk .pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:4px 0 0;padding:4px 0 8px}.dn-pk .pg button{max-width:none}.dn-pk .pg button:hover em{border-color:#3f7d3a}'+
 '.dn-pk .cta.w{max-width:380px;margin-left:auto;margin-right:auto}}'+
@@ -156,11 +156,11 @@ PG.map(function(x){return'<button type="button" data-pk="pg" data-f="'+x[0]+'"><
 /* 6. cuántos tienen el Botiquín */
 '<div class="sp"><b>+6.000</b><strong>personas ya tienen el Botiquín Herbal</strong><p>El libro más vendido del pack, entre la web, nuestras sucursales y WhatsApp.</p></div>'+
 /* 7. la cuenta (oferta): precio de cada libro en la tienda contra el pack */
-'<div class="sec tk" id="dn-pk-of"><div class="gr" data-sv><div><span class="kk">Hacé la cuenta</span><h2>Por separado suman <em data-pk="sum"></em>. En el pack, <b data-pk="p"></b>.</h2><p>Los mismos 5 libros, con el precio de cada uno en la tienda.</p></div>'+
+'<div class="sec tk" id="dn-pk-of"><div class="gr" data-sv><div class="hd"><span class="kk">Hacé la cuenta</span><h2>Por separado suman <em data-pk="sum"></em>. En el pack, <b data-pk="p"></b>.</h2><p>Los mismos 5 libros, con el precio de cada uno en la tienda.</p></div>'+
 '<div class="tic">'+L.map(function(b){return'<p class="r"><img src="'+cv(b)+'" alt="" width="480" height="720" loading="lazy"><span>'+E(b.t)+'</span><b data-pkb="'+b.k+'"></b></p>'}).join('')+
-'<p class="t"><span>Por separado</span><b><s data-pk="sum"></s></b></p><p class="t pk"><span>Pack 5 libros</span><b data-pk="p"></b></p></div></div>'+
-'<div class="sv" data-sv><b>Ahorrás <i data-pk="ah"></i></b><small>Cada libro te sale <i data-pk="per"></i></small></div>'+
-'<p class="gf" style="display:none"><i>'+IC.hoja+'</i>Es como pagar los otros 4 y llevarte el Botiquín Herbal gratis.</p>'+CT(1)+
+'<p class="t"><span>Por separado</span><b><s data-pk="sum"></s></b></p><p class="t pk"><span>Pack 5 libros</span><b data-pk="p"></b></p></div>'+
+'<div class="sv"><b>Ahorrás <i data-pk="ah"></i></b><small>Cada libro te sale <i data-pk="per"></i></small></div>'+
+'<p class="gf" style="display:none"><i>'+IC.hoja+'</i>Es como pagar los otros 4 y llevarte el Botiquín Herbal gratis.</p></div>'+CT(1)+
 '<div class="pso"><b>Así de simple</b><p><i>1</i>Comprás acá, con los medios de pago de la tienda.</p><p><i>2</i>Te enviamos los 5 libros en PDF por mail o WhatsApp.</p><p><i>3</i>Los leés en el celular, la compu o la tablet.</p></div></div>'+
 /* 8. preguntas */
 '<div class="sec"><span class="kk">Antes de comprar</span><h2>Preguntas frecuentes</h2>'+FQ.map(function(q){return'<details><summary>'+E(q[0])+'</summary><p>'+q[1]+'</p></details>'}).join('')+'</div>'+
